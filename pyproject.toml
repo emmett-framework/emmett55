@@ -8,7 +8,7 @@ version = "1.4.0"
 description = "The micro web framework for inventors"
 readme = "README.md"
 license = "BSD-3-Clause"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 
 authors = [
     { name = "Giovanni Barillari", email = "g@baro.dev" }
@@ -23,22 +23,23 @@ classifiers = [
     "License :: OSI Approved :: BSD License",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Topic :: Internet :: WWW/HTTP :: Dynamic Content",
     "Topic :: Software Development :: Libraries :: Python Modules"
 ]
 
 dependencies = [
     "click>=6.0",
-    "emmett-core[granian,reload]~=1.4.1",
+    "emmett-core[granian,reload]~=1.5.0",
 ]
 
 [project.optional-dependencies]
-orjson = ['orjson~=3.10']
+meteorjson = ['meteorjson~=3.13']
+orjson = ['meteorjson[orjson]~=3.13']
 rloop = ['rloop~=0.1; sys_platform != "win32"']
 uvloop = ['uvloop>=0.18.0; sys_platform != "win32" and platform_python_implementation == "CPython"']
 
